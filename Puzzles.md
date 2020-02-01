@@ -19,7 +19,10 @@ Once all the OK cells are plugged the cabin command centre will enable the ok of
 On the Cabin console the engine panel will enable a play button when power is ON. This button will play the audio source to solve the puzzle. At the same time the numbers of the right order to plug the engine cells
 
 Engine Room: 5 engine cells floating arround of 5 different colours, each corresponding with the right holder to put it.
-When the power is ON the cells can't be installed, when power is OFF
+When the power is ON the cells can't be installed, when power is OFF they can be placed to their respective holder.
 
 # Puzzle 3: Looking for signal
+you ahce to get out of the spaceship, there you'll find the antenna and will have to interact with its base and then you'll be able to controll it. rotating on one axis you'll have to turn it untill it's pointing to the right direction. a beep will sound louder and louder the closer you are to the right spot. Once at the riht spot and if you stay for longer than 3 seconds it will lock the rotation and you'll be able to move again and go back to the ship.
 
+# Extra Puzzle Cassettes
+There's 7 casettes roaming arround the whole map. One of them is plugged in the casette holder. Every time you interact with one it disapears and appears plugged in the cassette holder, once all of them are found a play button will enable at the casette holder, when pressed the path to the easter egg will be accessible.
