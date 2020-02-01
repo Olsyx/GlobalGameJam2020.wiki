@@ -12,3 +12,12 @@ When interacted with the Lightwrench, it allows the player to turn the anthean t
 
 # Satelite
 Our Space Position System's beacon. An anthena beeps when pointed to it.
+
+# Levers and buttons
+Can be interacted with a bare hand or with a tool it interacts with it as a switch. It gives power to stuff, changes state or makes something happen to the world
+
+# Holder
+It holds items... DUH!
+
+# NTH Cassetes
+7 cassetes with the power to change  everything, when the 7 of them are into their respective holder something amazing will happen (makes a box in red at the cargo Area disappear. Amazing, I know right?)
