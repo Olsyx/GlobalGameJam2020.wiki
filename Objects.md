@@ -1,5 +1,5 @@
 # Light-wrench
-Our bread and butter/fix it all. Use it into any damaged surface and fix it. It also allows you to turn the aircraft antena.
+Our bread and butter/fix it all. Use it into any damaged surface and fix it. It also allows you to turn the aircraft anthena.
 
 # Antimater Cells
 Our Ship's favourite juice. It gives fuel and power to the ship.
