@@ -3,6 +3,9 @@ Our bread and butter/fix it all. Use it into any damaged surface and fix it. It 
 
 # Antimater Cells
 Our Ship's favourite juice. It gives fuel and power to the ship.
+The cells can be in to different states:
+* OK: ready to power the ship
+* Faulty: they cannot power the ship
 
 # Motor Cells
 Valves of our motor, with an special order to plug, in order for them to work properly.
