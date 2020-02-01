@@ -13,7 +13,13 @@ There's 4 more antimater cells arround the cabin room. 3 of them OK and 1 faulty
 
 Once an OK cell is plugged the LED in the drawer on top of it turns green. It turns red if the cell is Faulty. The Led is turned of if nothing is plugged (Texture with emisive, not a light)
 
-# Puzzle 2: Engine in engine
+Once all the OK cells are plugged the cabin command centre will enable the ok off button tu turn the power ON or OFF
 
+# Puzzle 2: Engine in engine
+On the Cabin console the engine panel will enable a play button when power is ON. This button will play the audio source to solve the puzzle. At the same time the numbers of the right order to plug the engine cells
+
+Engine Room: 5 engine cells floating arround of 5 different colours, each corresponding with the right holder to put it.
+When the power is ON the cells can't be installed, when power is OFF
 
 # Puzzle 3: Looking for signal
+
